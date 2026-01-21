@@ -1,12 +1,24 @@
 <!DOCTYPE html>
 <html>
-    <head>
-        <title>Intern tasks</title>
-    </head>
-    <body>
-        <h1>Intern Eligiblity Checker</h1>
-        <button onclick ="check()">Check Status</button>
-        <p id="result"> </p>
-        <script src = "script.js"></script>
-    </body>
+<head>
+    <title>Intern Evaluation System</title>
+</head>
+<body>
+
+<h1>Evaluation of Interns</h1>
+
+<label>Name</label>
+<input type="text" id="internName" />
+<br><br>
+
+<label>Hours Worked</label>
+<input type="number" id="hoursWorked" />
+<br><br>
+
+<button onclick="evaluation()">Evaluate</button>
+
+<p id="result"></p>
+
+<script src="evaluateIntern.js"></script>
+</body>
 </html>
